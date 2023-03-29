@@ -60,6 +60,8 @@ if __name__ == '__main__':
     app.exec_() # Start the app
 
 ```
+> :warning: Edellisessä esimerkissä luotiin luokkaan kentät (tulevan olion ominaisuudet) kutakin käyttöliittymäelementtiä varten. Tätä ei välttämättä tarvitse tehdä erikseen, vaan sovellus voi käyttää `.ui`-tiedostoon määriteltyjen elementtien nimiä viittaamalla niihin suoraan. Intellisense ei kuitenkaan osaa näyttää näitä elementtien nimiä. Jos niille tehdään vastineet luokan määritykseen, intellisense osaa näyttää nämä kentät. Kentän nimi ei kuitenkaan saa olla sama kuin elementin nimi tyyliin `self.firstNameLineEdit = self.firstNameLineEdit`, koska siitä syntyy kehäviittaus. Jos taas kentän määrittelee tyyliin `self.firstNameLE = self.firstNameLineEdit` koodi toimii halutulla tavalla eli Intellisense tuntee `self.firstNameLE`:n 
+
 # Tärkeimmät elementit
 Qt Designerin avulla voi luoda käyttöliittymän eli ns. lomakkeen (form) peruselementit sekä joukon erikoiselementtejä. Tärkeimmät kontrollit, jotka löytyvät kaikista muistakin käyttöliittymätyökaluista ovat:
 
