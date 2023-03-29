@@ -20,7 +20,7 @@ import sys # For accessing system parameters
 # CLASS DEFINITIONS
 
 # Class for the main window
-class Ui(QtWidgets.QMainWindow):
+class MainWindow(QtWidgets.QMainWindow):
 
     # Constructor method
     def __init__(self):
@@ -56,7 +56,17 @@ class Ui(QtWidgets.QMainWindow):
 # CREATE & RUN UI
 if __name__ == '__main__':
     app = QtWidgets.QApplication(sys.argv) # Create the application
-    mainwindow = Ui() # Create the ui
+    mainwindow = MainWindow() # Create the ui
     app.exec_() # Start the app
 
 ```
+# Tärkeimmät elementit
+Qt Designerin avulla voi luoda käyttöliittymän eli ns. lomakkeen (form) peruselementit sekä joukon erikoiselementtejä. Tärkeimmät kontrollit, jotka löytyvät kaikista muistakin käyttöliittymätyökaluista ovat:
+
+* Line Edit - tekstikenttä, johon yleensä syötetään yksirivinen merkkijono
+* Plain Text Edit - tekstikenttä monirivisten merkkijonojen syöttämiseen ilman muotoiluja
+* Text Edit - monirivinen tekstikenttä, jossa on tekstin muotoiluominaisuudet
+* Combo Box - yhdistelmäruutu, valintojen tekeminen avattavasta vaihtoehtojen luettelosta
+* Check Box - valintaruutu, yhden tai useamman valinnan tekemiseen
+* Radio Button - valintapainike toisensa poissulkevien valintojen tekemiseen
+
