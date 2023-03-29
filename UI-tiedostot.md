@@ -36,7 +36,8 @@ class MainWindow(QtWidgets.QMainWindow):
         self.anotherControlName = self.findChild(QtWidgets.QLineEdit, 'anotherUiFileControlName') # Assignment by pointer for a line edit
 
         # Indicators
-        self.indicatorName = self.findChild(QtWidgets.QLabel , 'uiFileIndicatorName')
+        self.indicatorNamer = self.uiFileIndicatorName
+        self.anotherindicatorName = self.findChild(QtWidgets.QLabel , 'uiFileAnotherIndicatorName')
 
         # SIGNALS
         # Signals are triggered when something happens
