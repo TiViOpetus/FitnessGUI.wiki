@@ -113,7 +113,7 @@ class MainWindow(QtWidgets.QMainWindow):
         # If reading of the file is successful make a pixmap of the file and show it on a label 
         if fileName:
 
-            # Conver picture file to a pixmap
+            # Convert the picture file to a pixmap
             picture = QPixmap(fileName)
             self.pictureLabel.setPixmap(picture) # Put the pixmap to the Label element pictureLabel
 ```
