@@ -38,13 +38,12 @@ class Ui(QtWidgets.QMainWindow):
         # Indicators
         self.indicatorName = self.findChild(QtWidgets.QLabel , 'uiFileIndicatorName')
 
-        # SIGNAL
+        # SIGNALS
         # Signals are triggered when something happens
 
         # When a button has been clicked by the user call a method (slot)
         self.controlName.clicked.connect(self.someMethod)  
 
-      
         # MAKE UI VISIBLE
         self.show() # Ui can be made visible also later in main part of the program
 
@@ -53,5 +52,11 @@ class Ui(QtWidgets.QMainWindow):
     
     def someMethod(self)
         self.indicatorName.setText('Hippopotamus') # Sets the text of label
+
+# CREATE & RUN UI
+if __name__ == '__main__':
+    app = QtWidgets.QApplication(sys.argv) # Create the application
+    mainwindow = Ui() # Create the ui
+    app.exec_() # Start the app
 
 ```
