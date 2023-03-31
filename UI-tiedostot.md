@@ -13,7 +13,7 @@ Monimutkaisemmissa sovelluksissa saatetaan käyttää useita eri tiedoissa mää
 # =========================================
 
 # LIBRARIES AND MODULES
-from PyQt5 import QtWidgets, uic # Elements and a tool to load the UI from ui file
+from PyQt6 import QtWidgets, uic # Elements and a tool to load the UI from ui file
 import sys # For accessing system parameters
 
 
