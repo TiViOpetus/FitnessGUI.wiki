@@ -8,6 +8,8 @@ Koodia on myös muutettu siten, että lantion ympärys piilotetaan kokonaan mies
 
 ![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/3e685fe1-c935-4292-a51f-1c81c95d8f06)
 
+## Kuvaresurssien määrittely QtDesigner-ohjelmassa
+
 Kuvien käyttäminen PyQT-sovelluksessa vaatii joitakin esitöitä itse piirtämisen lisäksi. Käyttöliittymäelementtien taustakuvat tai kuvakkeet (ikonit) on tallennettava resurssitiedostoon.
 
 ![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/98d1e8f6-86ef-453a-a519-7d8eee71cb3e)
@@ -26,4 +28,53 @@ Tämän jälkeen valitaan resurssitiedostosta haluttu kuva:
 
 > :warning: Tyylin muokkaamisessa on valittava vaihtoehto ikkunan valikon nuolisymbolista. Jos vain painaa näkyvää vaihtoehtoa, tyyli määritys jää vajaaksi ja ohjelma antaa siitä virheilmoituksen.
 
+## Resurssien käyttäminen ohjelmakoodissa
+PyQt ei suoraan osaa käyttää resurssitiedoston kuvia, vaan resurssitiedosto on käännettävä Python-moduuliksi. Se tehdään komennolla:
+`pyrcc5 BGPictures.qrc -o BGPictures.py` esimerkin `BGPictures.qrc`-resurssitiedostosta.
+
+Pääohjelmassa tai muussa moduulissa, joka käyttää resurssietiedostoon määriteltyjä kuvatiedostoja lisätäään tarvittavat viittaukset:
+
+```python
+# LIBRARIES AND MODULES
+import sys # For system arguments if needed to run the app
+from PyQt5 import QtCore # Core functionality of Qt
+from PyQt5 import QtWidgets as QW # UI elements functionality
+from PyQt5.uic import loadUi # Reads the UI file
+import BGPictures # Compiled resources for background images
+
+...
+
+class MainWindow(QW.QMainWindow):
+
+    """MainWindow for the fitness app"""
+
+    # Constructor for the main window
+    def __init__(self):
+        super().__init__()
+
+        # Load the UI file
+        loadUi('main.ui', self)
+
+        ...
+        
+        # Background image for body dimensions is a QFrame with a background image (by default a woman)
+        self.dimensionBox = self.dimensionFrame
+
+        ...
+
+   def activateCalculatePB(self):
+        self.calculatePB.setEnabled(True)
+        if self.nameLE.text() == '':
+            self.calculatePB.setEnabled(False)
+
+        if self.genderCB.currentText() == 'Nainen' or self.genderCB.currentText() == '':
+            self.hipsSB.show() # Show Hips spinbox
+            self.dimensionBox.setStyleSheet("background-image : url(NaisSlice.png)") # Change the bg image
+
+        if self.hipsSB.value() == 50:
+                self.calculatePB.setEnabled(False)
+        else:
+            self.hipsSB.hide() # Hide Hips spinbox
+            self.dimensionBox.setStyleSheet("background-image : url(MiesSlice.png)") # Change the bg image
+       
 
