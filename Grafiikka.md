@@ -28,6 +28,14 @@ Tämän jälkeen valitaan resurssitiedostosta haluttu kuva:
 
 > :warning: Tyylin muokkaamisessa on valittava vaihtoehto ikkunan valikon nuolisymbolista. Jos vain painaa näkyvää vaihtoehtoa, tyyli määritys jää vajaaksi ja ohjelma antaa siitä virheilmoituksen.
 
+### Staattiset kuvat
+Jos kuvaa ei tarvitse käsitellä ohjelmallisesti, sen voi lisätä käyttöliittymään `Qlabel`-elementtinä. Silloin ei ole tarvetta luoda resurssitiedostoa, vaan kuvan voi ladata QtDesigner-ohjelmassa suoraan:
+
+![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/5d23c2f8-0ada-4aa4-90e7-11c4bd68091b)
+
+Vedä otsake (QLabel) käyttöliittymään ja suurenna se sopivan kokoiseksi. Valitse sen ominaisuuksista `pixmap` ja avaa nuolipainikkeella (2) vaihtoehto `Choose File...`. Valitse dialogi-ikkunasta haluttu tiedosto porjektin hakemistosta ja rastita tarvittaessa sisällön skaalaus (4).
+
+
 ## Resurssien käyttäminen ohjelmakoodissa
 PyQt ei suoraan osaa käyttää resurssitiedoston kuvia, vaan resurssitiedosto on käännettävä Python-moduuliksi. Se tehdään komennolla:
 `pyrcc5 BGPictures.qrc -o BGPictures.py` esimerkin `BGPictures.qrc`-resurssitiedostosta.
