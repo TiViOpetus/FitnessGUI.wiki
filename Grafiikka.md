@@ -85,4 +85,26 @@ class MainWindow(QW.QMainWindow):
             self.hipsSB.hide() # Hide Hips spinbox
             self.dimensionBox.setStyleSheet("background-image : url(MiesSlice.png)") # Change the bg image
        
+```
 
+### QLabel:n ohjelmallinen käsittely
+
+Otsakkeen kuvan voi määritellä myös käytön aikana ohjelmallisesti. Tällöin sovellus vaatii `PyQt5.QtGui`kirjastosta `QPixmap`-luokan tuonnin.
+
+Seuraavassa koodikatkelmassa ladataan png-kuva näytettäväksi:
+
+```python
+# LIBRARIES AND MODULES
+import sys # For system arguments if needed to run the app
+from PyQt5 import QtCore # Core functionality of Qt
+from PyQt5 import QtWidgets as QW # UI elements functionality
+from PyQt5.uic import loadUi # Reads the UI file
+from PyQt5.QtGui import QPixmap
+
+...
+
+        self.sloganLbl = self.sloganLabel
+        pixmapToShow = QPixmap('Kuntoillaan.png')
+        self.sloganLbl.setPixmap(pixmapToShow)
+
+```
