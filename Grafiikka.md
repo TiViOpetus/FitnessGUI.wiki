@@ -20,3 +20,10 @@ Käyttöliittymäelementtien taustakuvat määritelään tyyliasetusten `Style S
 
 ![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/fff83808-136e-4259-a6ed-c55429b9a0aa)
 
+Tämän jälkeen valitaan resurssitiedostosta haluttu kuva:
+
+![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/dbf40b09-9e9a-4d4e-bab9-9fefccfb8ae1)
+
+> :warning: Tyylin muokkaamisessa on valittava vaihtoehto ikkunan valikon nuolisymbolista. Jos vain painaa näkyvää vaihtoehtoa, tyyli määritys jää vajaaksi ja ohjelma antaa siitä virheilmoituksen.
+
+
