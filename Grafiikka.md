@@ -1,6 +1,5 @@
 # Grafiikka osana käyttöliittymää
-
-Graafinen käyttöliittymässä grafiikan avulla voidaan helpottaa sovelluksen käyttämistä, jakaa informaatiota tai ainoastaan tehdä sovelluksesta mielenkiintoisempi. Seuraavassa esimerkissä kuntoilusovelluksen kehon mittojen syöttäminen tapahtuu `QFrame`-elementiin, jonka taustakuvaa voidaan vaihtaa kuntoilijan sukupuolen mukaan.
+Käyttöliittymässä grafiikan avulla voidaan helpottaa sovelluksen käyttämistä, jakaa informaatiota tai ainoastaan tehdä sovelluksesta mielenkiintoisempi. Seuraavassa esimerkissä kuntoilusovelluksen kehon mittojen syöttäminen tapahtuu `QFrame`-elementiin, jonka taustakuvaa voidaan vaihtaa kuntoilijan sukupuolen mukaan.
 
 ![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/afa67c6f-0112-4cc3-baa8-7d5f35420d72)
 
