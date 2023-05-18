@@ -32,7 +32,7 @@ Jos kuvaa ei tarvitse käsitellä ohjelmallisesti, sen voi lisätä käyttöliit
 
 ![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/5d23c2f8-0ada-4aa4-90e7-11c4bd68091b)
 
-Vedä otsake (QLabel) käyttöliittymään ja suurenna se sopivan kokoiseksi. Valitse sen ominaisuuksista `pixmap` ja avaa nuolipainikkeella (2) vaihtoehto `Choose File...`. Valitse dialogi-ikkunasta haluttu tiedosto porjektin hakemistosta ja rastita tarvittaessa sisällön skaalaus (4).
+Vedä otsake (QLabel) käyttöliittymään ja suurenna se sopivan kokoiseksi (1). Valitse sen ominaisuuksista `pixmap` ja avaa nuolipainikkeella (2) vaihtoehto `Choose File...` (3). Valitse dialogi-ikkunasta haluttu tiedosto porjektin hakemistosta ja rastita tarvittaessa sisällön skaalaus (4).
 
 
 ## Resurssien käyttäminen ohjelmakoodissa
@@ -98,12 +98,12 @@ import sys # For system arguments if needed to run the app
 from PyQt5 import QtCore # Core functionality of Qt
 from PyQt5 import QtWidgets as QW # UI elements functionality
 from PyQt5.uic import loadUi # Reads the UI file
-from PyQt5.QtGui import QPixmap
+from PyQt5.QtGui import QPixmap # For converting picture files to pixmaps
 
 ...
 
         self.sloganLbl = self.sloganLabel
-        pixmapToShow = QPixmap('Kuntoillaan.png')
-        self.sloganLbl.setPixmap(pixmapToShow)
+        pixmapToShow = QPixmap('Kuntoillaan.png') # Create a pixmap from a png file
+        self.sloganLbl.setPixmap(pixmapToShow) # Put the pixmap to the label
 
 ```
