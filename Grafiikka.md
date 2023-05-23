@@ -107,3 +107,14 @@ from PyQt5.QtGui import QPixmap # For converting picture files to pixmaps
         self.sloganLbl.setPixmap(pixmapToShow) # Put the pixmap to the label
 
 ```
+# Harjoituksia
+
+Luo kuvatiedosto, jonka avulla voidaan luoda toistuva taustakuvio, seuraavassa kuvassa esimerkki ns. tapetista (wall paper), joka toistaa peruskuviota (tile, pattern):
+
+![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/12b565a0-d3ee-48ff-ac55-cc5c460bd7c7)
+
+Yhdistele perusmuotoja ja kuvia maskien tai valintatyökalujen avulla luodaksesi seuraavan kuvan:
+
+![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/a29ad744-e004-43af-86fa-458ccbca69a3)
+
+
