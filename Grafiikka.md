@@ -109,7 +109,8 @@ from PyQt5.QtGui import QPixmap # For converting picture files to pixmaps
 ```
 # Harjoituksia
 
-Luo kuvatiedosto, jonka avulla voidaan luoda toistuva taustakuvio, seuraavassa kuvassa esimerkki ns. tapetista (wall paper), joka toistaa peruskuviota (tile, pattern):
+## Toistuva taustakuvio
+Luo kuvatiedosto, jonka avulla voidaan luoda toistuva taustakuvio (repeating pattern, wall paper) käyttöliittymäelementin taustaksi, seuraavassa kuvassa esimerkki ns. tapetista (wall paper), joka toistaa peruskuviota (tile, pattern):
 
 ![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/12b565a0-d3ee-48ff-ac55-cc5c460bd7c7)
 
@@ -121,7 +122,8 @@ Esim. Krita-piirto-ohjelman Transform-työkalun keski- ja kulmapisteiden avulla 
 
 ![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/46da0701-f5b9-414c-bc2d-aa408ae688c6)
 
-
+> :warning: Elementin sisällä olevan elementin tyyliasetukset korvautuvat isäntäelementin asetuksilla. Edellisen esimerkin Panic-painike ei ole Frame-elementin sisällä, jolloin sillä on oman tyylimäärityksensä mukainen punainen väri. Esimerkissä on luotu ensin pieni Frame-elementti ja sen jälkeen painike elementin ulkopuolelle. Lopuksi Frame-elementin kokoa on muutettu siten, että painike jää elementin sisälle vasta koon muutoksen jälkeen.
+## Rasterin ja vektorin yhdistelmät
 Yhdistele perusmuotoja ja kuvia maskien tai valintatyökalujen avulla luodaksesi seuraavan kuvan:
 
 ![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/a29ad744-e004-43af-86fa-458ccbca69a3)
