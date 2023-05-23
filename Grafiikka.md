@@ -126,4 +126,4 @@ Yhdistele perusmuotoja ja kuvia maskien tai valintatyökalujen avulla luodaksesi
 
 ![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/a29ad744-e004-43af-86fa-458ccbca69a3)
 
-
+Kuvassa on käytetty vektorina piirrettyä ympyrää, sisävarjoa tehosteena sekä erilaisia valintatyökaluja alkuperäisessä kuvassa olevan taustan poistamiseen.
