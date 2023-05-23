@@ -113,6 +113,10 @@ Luo kuvatiedosto, jonka avulla voidaan luoda toistuva taustakuvio, seuraavassa k
 
 ![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/12b565a0-d3ee-48ff-ac55-cc5c460bd7c7)
 
+Toistuvat kuviot tehdään yleensä siten, että luodaan nelilön muotoinen alue, jonka keskelle sijoitetaan kokonainen kuvaobjekti. Kulmiin ja reunojen keskipisteisiin sijoitetaan kuvia, siten, että ne leikkautuvat alueen ulkopuolelta, kun tausta rajataan neliön sivuihin.
+
+![TaustaPuolivalmis](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/8e924817-b9b2-4260-b3b8-a42d5cf9febe)
+
 Yhdistele perusmuotoja ja kuvia maskien tai valintatyökalujen avulla luodaksesi seuraavan kuvan:
 
 ![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/a29ad744-e004-43af-86fa-458ccbca69a3)
