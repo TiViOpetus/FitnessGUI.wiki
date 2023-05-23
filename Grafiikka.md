@@ -122,7 +122,15 @@ Esim. Krita-piirto-ohjelman Transform-työkalun keski- ja kulmapisteiden avulla 
 
 ![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/46da0701-f5b9-414c-bc2d-aa408ae688c6)
 
-> :warning: Elementin sisällä olevan elementin tyyliasetukset korvautuvat isäntäelementin asetuksilla. Edellisen esimerkin Panic-painike ei ole Frame-elementin sisällä, jolloin sillä on oman tyylimäärityksensä mukainen punainen väri. Esimerkissä on luotu ensin pieni Frame-elementti ja sen jälkeen painike elementin ulkopuolelle. Lopuksi Frame-elementin kokoa on muutettu siten, että painike jää elementin sisälle vasta koon muutoksen jälkeen.
+> :warning: Elementin sisällä olevan elementin tyyliasetukset korvautuvat isäntäelementin asetuksilla. Edellisen esimerkin Panic-painike ei ole Frame-elementin sisällä, jolloin sillä on oman tyylimäärityksensä mukainen punainen väri. Esimerkissä on luotu ensin pieni Frame-elementti ja sen jälkeen painike elementin ulkopuolelle. Lopuksi Frame-elementin kokoa on muutettu siten, että painike jää elementin sisälle vasta koon muutoksen jälkeen. Muussa tapauksessa tyylimääritys periytyy isäntäelementiltä:
+
+![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/5b93c326-c25b-461e-a38f-c90bccd65dff)
+
+Oikein tehtynä elementtipuu näyttää seuraavalta:
+
+![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/79a83b38-3738-4aeb-b28d-05dfaea32d01)
+
+
 ## Rasterin ja vektorin yhdistelmät
 Yhdistele perusmuotoja ja kuvia maskien tai valintatyökalujen avulla luodaksesi seuraavan kuvan:
 
