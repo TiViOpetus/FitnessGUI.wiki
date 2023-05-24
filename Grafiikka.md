@@ -137,3 +137,8 @@ Yhdistele perusmuotoja ja kuvia maskien tai valintatyökalujen avulla luodaksesi
 ![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/a29ad744-e004-43af-86fa-458ccbca69a3)
 
 Kuvassa on käytetty vektorina piirrettyä ympyrää, sisävarjoa tehosteena sekä erilaisia valintatyökaluja alkuperäisessä kuvassa olevan taustan poistamiseen.
+
+Käyttöliittymästä voi luoda useita versioita ja esitellä niitä tilaajalle. `Form`-valikosta löytyvällä `Preview`-toiminnolla voi katsella eri versioita ja Signal-Slot -editorin avulla voi myös simuloida kontrollien ja indikaattorien toimintaa. Seuraavassa kuvassa on toinen versio käyttöliittymästä:
+
+![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/761f23fa-800d-4601-8d3f-091f879fc9ab)
+
