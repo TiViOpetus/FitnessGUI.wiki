@@ -140,5 +140,6 @@ Kuvassa on käytetty vektorina piirrettyä ympyrää, sisävarjoa tehosteena sek
 
 Käyttöliittymästä voi luoda useita versioita ja esitellä niitä tilaajalle. `Form`-valikosta löytyvällä `Preview`-toiminnolla voi katsella eri versioita ja Signal-Slot -editorin avulla voi myös simuloida kontrollien ja indikaattorien toimintaa. Seuraavassa kuvassa on toinen versio käyttöliittymästä:
 
-![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/761f23fa-800d-4601-8d3f-091f879fc9ab)
+![image](https://github.com/TiViOpetus/FitnessGUI/assets/24242044/dbcae3c1-eaa4-44ca-b339-8777514d8982)
+
 
