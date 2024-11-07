@@ -51,7 +51,7 @@ class MainWindow(QtWidgets.QMainWindow):
     # SLOTS
     # Methods to execute when the corresponding signal is emitted
     
-    def someMethod(self)
+    def someMethod(self):
         self.indicatorName.setText('Hippopotamus') # Sets the text of label
 
 # CREATE & RUN UI
